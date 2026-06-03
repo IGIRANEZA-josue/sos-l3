@@ -1,5 +1,27 @@
 {
+<<<<<<< HEAD
   "dependencies": {
     "vue-router": "^5.0.7"
+=======
+  "name": "sos-l3",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "router": "^2.2.0",
+    "tailwindcss": "^4.3.0",
+    "vue": "^3.5.34",
+    "vue-router": "^5.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "vite": "^8.0.12"
+>>>>>>> d840202b9e3bc07f92c75ea683dedb083dcd8710
   }
 }
